@@ -22,7 +22,7 @@ face_attendance/
 
 ⚙️ Setup & Run:
 1. Clone repository  
-git clone https://github.com/your-username/face-attendance.git  
+git clone https://github.com/YashfaArshad/face-attendance.git  
 cd face-attendance  
 
 2. Install dependencies  
@@ -56,8 +56,5 @@ Add face recognition, multi-user detection, image storage, and cloud deployment
 
 📌 Learning Outcomes:
 Computer vision basics, real-time video processing, and Streamlit web app development  
-
-🎥 Demo Idea:
-Show entering name → camera detects face → attendance gets recorded  
 
 🙌 This project was developed as part of an AI Internship task.
